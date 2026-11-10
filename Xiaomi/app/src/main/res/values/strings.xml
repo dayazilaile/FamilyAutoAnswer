@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">亲情接听</string>
+    <string name="accessibility_description">识别微信语音和视频来电，并在找到明确标注的接听控件时尝试自动接听。</string>
+</resources>
